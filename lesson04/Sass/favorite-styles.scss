@@ -1,0 +1,33 @@
+// Scss Document
+$logoyellow: #ED6;
+$darkyellow: #ED0;
+$lightyellow: #FF3;
+$logoblue: #069;
+$darkblue: #089;
+$lightblue: #08A;
+$font-stack: "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+@import "_base.scss";
+body {
+	font-family: $font-stack;
+	color: #000;
+	margin: 0;
+}
+nav {
+	background: $logoyellow;
+	text-align: center;
+	overflow: auto;
+}
+ul {
+	list-style: none;
+	margin: 5px;
+	li {
+		display: inline-block;
+		a {
+			margin: 0;
+			padding: 10px 15px;
+			color: $logoblue;
+			text-decoration: none;
+			background: $lightyellow;
+		}
+	}
+}
